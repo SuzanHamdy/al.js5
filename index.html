@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Summer Breeze</title>
+</head>
+
+<body>
+    <section class="section1">
+        <div>
+            <h1>Relax in Summer Breeze</h1><br /><br />
+
+            <p>Your perfect summer getaway destination</p>
+        </div>
+    </section><br>
+    <section class="section2">
+        <h2>Comfortable Rooms</h2>
+        <p>Cozy accommodations with all the amenities you need for a perfect stay.</p>
+        <h2>Beach Access</h2>
+        <p>Just steps away from the beautiful sandy beach and crystal clear water.</p>
+        <h2>Summer Activities</h2>
+        <p>Enjoy a variety of outdoor activities, from beach volleyball to snorkeling.</p>
+    </section><br>
+    <section class="section3">
+        <h3>Summer Special: 20% Off June Stays</h3>
+        <p>Book your summer vacation now and enjoy our special discount.</p>
+    </section><br>
+    <section class="section4">
+        <h2>BOOK YOUR SUMMER ESCAPE</h2>
+        <form action="#">
+            <label for="checkin">Check-in Date:</label>
+            <input type="date" id="checkin" name="check-in" required />
+            <label for="checkout">Check-out Date:</label>
+            <input type="date" id="checkout" name="check-out" required />
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="1" required />
+            <label for="roomtype">Room Type:</label>
+            <select id="roomtype" name="room-type" required>
+                <option value="standard">Standard Room</option>
+                <option value="deluxe">Deluxe Room</option>
+                <option value="suite">Suite</option>
+            </select><br><br>
+            <button type="submit">Check Availability</button>
+    </section>
+    <footer>
+        <p>Summer Breeze Hotel &copy; 2023 | Simple Summer Relaxation</p>
+    </footer>
+</body>
+
+</html>
